@@ -33,7 +33,7 @@ public class User {
 
     private LocalDate createdAt = LocalDate.now();
 
-    // Constructors
+    // Constructors-for now
     public User() {}
 
     public User(String name, String email, String password, Integer age, String gender, String bio, String profession, Intention intention, String location) {
@@ -133,7 +133,7 @@ public class User {
         this.createdAt = createdAt;
     }
 
-    // Enum for user intentions
+    // Enum for user intentions-for now
     public enum Intention {
         DATING,
         LONG_TERM,
